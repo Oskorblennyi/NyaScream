@@ -1,0 +1,22 @@
+.section .rsrc,"dr"
+.p2align 2
+root:
+.long 0,0
+.short 0,0,0,1
+.long 24, 0x80000000+(type_dir-root)
+type_dir:
+.long 0,0
+.short 0,0,0,1
+.long 1, 0x80000000+(name_dir-root)
+name_dir:
+.long 0,0
+.short 0,0,0,1
+.long 1033, data_entry-root
+data_entry:
+.long root@IMGREL + (payload-root)
+.long payload_end-payload
+.long 65001,0
+payload:
+.incbin "application.manifest"
+payload_end:
+.p2align 2

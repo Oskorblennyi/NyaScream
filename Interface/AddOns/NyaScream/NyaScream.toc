@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: NyaScream
+## Notes: Уведомления о важных игровых событиях
+## Author: NyaScream
+## Version: 0.4.1-preview
+## OptionalDeps: DBM-Core
+## SavedVariablesPerCharacter: NyaScreamDB
+NyaScream.lua
+Bridge.lua
+Settings.lua
